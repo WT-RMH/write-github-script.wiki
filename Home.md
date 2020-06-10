@@ -18,5 +18,5 @@ Hi there and welcome to the Tellus Github Wiki Page!
 ***
 4. [Github Projects using the KANBAN](https://github.com/WT-RMH/write-github-script/wiki/_new)
 ***
-5. Pull requests etc. 
+5. [Closing issues with Pull requests](https://github.com/WT-RMH/write-github-script/wiki/Closing-issues-with-Pull-requests) 
 ***
