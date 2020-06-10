@@ -7,6 +7,8 @@
 Hi there and welcome to the Tellus Github Wiki Page!
 ***
 1. Explaining Github 
+
+[![](http://img.youtube.com/vi/w3jLJU7DT5E/0.jpg)](http://www.youtube.com/watch?v=w3jLJU7DT5E "What is Github")
 ***
 2. The Process of Tellus Development using Github, making branches etc.
 ***
