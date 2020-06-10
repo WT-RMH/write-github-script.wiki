@@ -2,7 +2,7 @@
 
 
 <img src="https://github.com/WT-RMH/write-github-script/blob/master/images/robot-waving.png" width="20%">
-
+  
 
 Hi there and welcome to the Tellus Github Wiki Page!
 ***
