@@ -7,6 +7,9 @@
 Hi there and welcome to the Tellus Github Wiki Page!
 ***
 1. Explaining Github 
+Github is a cloud-based repository hosting service. Essentially, it makes it a lot easier for individuals and teams to develop code for version control and collaboration.
+:movie_camera: Please click the video below for an explanation of how GitHub works! :movie_camera:
+
 
 [![](http://img.youtube.com/vi/w3jLJU7DT5E/0.jpg)](http://www.youtube.com/watch?v=w3jLJU7DT5E "What is Github")
 ***
