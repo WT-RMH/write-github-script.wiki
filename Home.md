@@ -2,3 +2,21 @@
 
 
 <img src="https://github.com/WT-RMH/write-github-script/blob/master/images/robot-waving.png" width="20%">
+
+
+Hi there and welcome to the Tellus Github Wiki Page!
+***
+1. Explaining Github 
+***
+2. The Process of Tellus Development using Github, making branches etc.
+***
+3. Finding and Identifying Issues
+* How to write an Issue in Github
+* Templates
+* Descriptions
+* Labels
+***
+4. Projects using the KANBAN
+***
+5. Pull requests etc. 
+***
