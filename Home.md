@@ -10,7 +10,7 @@ Hi there and welcome to the Tellus Github Wiki Page!
 ***
 2. [Tellus Development using Github, making branches etc.](https://github.com/WT-RMH/write-github-script/wiki/_new)
 ***
-3. Finding and Identifying Issues
+3. [Identifying Issues](https://github.com/WT-RMH/write-github-script/wiki/_new)
 * How to write an Issue in Github
 * Templates
 * Descriptions
