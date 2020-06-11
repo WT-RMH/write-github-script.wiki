@@ -22,9 +22,10 @@ When on the Issue Tab, an issue can be created by clicking on the green "New Iss
 
 ***
 
-* How to write an Issue in Github using the Tellus Templates
-* Assigning Issues to Github Projects and Users
-* [🏷️ Label Guidance 🏷️ ](https://github.com/wood-thilsted/Tellus/wiki/Issue-Labels)
+**How to write an Issue in Github using the Tellus Templates**
+**Assigning Issues to Github Projects and Users**
+**Adding Labels**
+[🏷️ Label Guidance 🏷️ ](https://github.com/wood-thilsted/Tellus/wiki/Issue-Labels)
 
 
 
