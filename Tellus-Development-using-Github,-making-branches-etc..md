@@ -2,6 +2,7 @@
 
 When working on a Tellus feature or fixing an issue, you should create a new branch off of master. Changes you make on a branch don't affect the master branch, so you're free to experiment and commit changes, safe in the knowledge that your branch won't be merged until it's ready to be reviewed by someone you're collaborating with. The branch name should have your initials and should be descriptive (e.g. "Permeability_plotting_IAR"), so that others can see who 'owns' each branch and what is being worked on.
 
+![Alt Text](https://media.giphy.com/media/RKGUOuna2hZYtGsHOS/giphy.gif)
 	
 > **NOTE:**
 > Once your branch is created it is important that you regularly "Fetch origin". The git fetch command downloads commits, files, and refs from a remote repository into your local repo. Fetching is what you do when you want to see what everybody else has been working on. Fetch gets the latest updates from origin but doesn't update your local working copy with the changes. After you click Fetch origin, the button changes to Pull Origin.
