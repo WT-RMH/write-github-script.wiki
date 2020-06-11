@@ -25,24 +25,23 @@ When on the Issue Tab, an issue can be created by clicking on the green "New Iss
 Following selection of one of the above Tellus Issue Templates, you will be redirected to a relevant page to fill in specific details of your issue under headings and descriptions. The user should remove any extra information that it is not applicable, so that a conclusive issue report remains.
 <br> 
 <br> 
-**_Assigning Issues to Users (Assignees)_**
+👤 **_Assigning Issues to Users (Assignees)_**
 <br> 
 You can assign up to 10 people to each issue, giving the nominated Assignee an email notification when they have been suggested for an input on a particular Issue.  Assignees can be added and removed by clicking on the assignees dropdown in the sidebar and adding multiple users.
 <br>
 <br>
-**_Adding Labels_**
+🏷️ **_Adding Labels_**
 <br>
 In repositories you can assign labels to issues and pull requests to help organise your projects. So that Issues can be filtered depending on the issue type, size and priority.  
-[🏷️  Please click here for Guidance on Issue Labels! 🏷️ ](https://github.com/wood-thilsted/Tellus/wiki/Issue-Labels)
+[Please click here for Guidance on Issue Labels!](https://github.com/wood-thilsted/Tellus/wiki/Issue-Labels)
 <br>
 <br>
-**_Assigning Issues to Github Projects_**
+📝  **_Assigning Github Projects to Issues_**
 <br> 
 Project boards on GitHub help you organise and prioritise your Issues related to a specific task/deliverable. Relating the issue to a Github Project can help to priority tasks  
-[📝  Please click here for Guidance on Project Boards! 📝](https://github.com/WT-RMH/write-github-script/wiki/Github-Projects-using-the-KANBAN)  
+[Please click here for Guidance on Project Boards!](https://github.com/WT-RMH/write-github-script/wiki/Github-Projects-using-the-KANBAN)  
 <br>
-<br>
-**_Assigning Issues to Milestones_**
+🚩 **_Assigning Issues to Milestones_**
 <br> 
 Milestones are groups of issues that correspond to a project and/or time period. It is a way to add a time stamp on your Tellus development deliverables by using a deadline date. They are an optional additional to you Issue post. 
 <br>
