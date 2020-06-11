@@ -1,5 +1,8 @@
 ***
 ### Pull Requests
+Pull requests are proposed changes to a repository submitted by a user and accepted or rejected by a repository's collaborators. Like issues, pull requests each have their own discussion forum.
+<br>
+<br>
 When on the Pull Request Tab, a Pull Request can be created by clicking on the "New Pull Request" button. It should be ensured that the correct compare branch is selected to merge onto the base master branch, and by clicking on the "Create pull request" button. Then displayed is the associated Pull Request template, where the user is prompted to fill in specific details of the Pull Request under headings and descriptions. The user should remove any extra information that it is not applicable, so that a conclusive Pull Request report remains.
 <br> 
 <br> 
