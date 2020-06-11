@@ -15,6 +15,8 @@ When on the Issue Tab, an issue can be created by clicking on the green "New Iss
 * Development request: Specific improvements for Tellus to be more efficient or further methods of analysis, for example "Phi'-e plot in Global Parameters tab".
 * Formatting change : Areas for presentation to be improved such as "Text being in displayed in subscript on a figure legend". 
 
+***
+
 * How to write an Issue in Github using the Tellus Templates
 * Assigning Issues to Github Projects and Users
 * [🏷️ Label Guidance 🏷️ ](https://github.com/wood-thilsted/Tellus/wiki/Issue-Labels)
