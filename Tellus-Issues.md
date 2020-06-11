@@ -39,7 +39,7 @@ In repositories you can assign labels to issues and pull requests to help organi
 **_Assigning Issues to Github Projects_**
 <br> 
 Project boards on GitHub help you organise and prioritise your Issues related to a specific task/deliverable. Relating the issue to a Github Project can help to priority tasks  
-[📝  Please click here for Guidance on Project Boards! 📝](https://github.com/wood-thilsted/Tellus/wiki/Issue-Labels)  
+[📝  Please click here for Guidance on Project Boards! 📝](https://github.com/WT-RMH/write-github-script/wiki/Github-Projects-using-the-KANBAN)  
 <br>
 <br>
 **_Assigning Issues to Milestones_**
