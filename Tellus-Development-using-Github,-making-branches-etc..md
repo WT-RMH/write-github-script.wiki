@@ -1,11 +1,12 @@
 ### Making a branch from master
 
-When working on a Tellus feature or fixing an issue, you should create a new branch off of master. Changes you make on a branch don't affect the master branch, so you're free to experiment and commit changes, safe in the knowledge that your branch won't be merged until it's ready to be reviewed by someone you're collaborating with. The branch name should have your initials and should be descriptive (e.g. "Permeability_plotting_IAR"), so that others can see who 'owns' each branch and what is being worked on.
+When working on a Tellus feature or fixing an issue, you should create a new branch off of master. Changes you make on a branch don't affect the master branch, so you're free to experiment and commit changes, safe in the knowledge that your branch won't be merged until it's ready to be reviewed by someone you're collaborating with. The branch name should have your initials and should be descriptive (e.g. "RMH_Global_OCR"), so that others can see who 'owns' each branch and have an idea of what is being worked on.
 
-![Alt Text](https://media.giphy.com/media/RKGUOuna2hZYtGsHOS/giphy.gif)
+![Alt Text](https://media.giphy.com/media/mAOn9wVLqN8HPWGlTc/giphy.gif)
+
 	
 > **NOTE:**
-> Once your branch is created it is important that you regularly "Fetch origin". The git fetch command downloads commits, files, and refs from a remote repository into your local repo. Fetching is what you do when you want to see what everybody else has been working on. Fetch gets the latest updates from origin but doesn't update your local working copy with the changes. After you click Fetch origin, the button changes to Pull Origin.
+> Once your branch is created it is important that you regularly "Fetch origin". This command downloads files, commits, and refs from a remote repository into your local repo. Fetching is what you do when you want to see what everybody else has been working on. A Fetch gets the latest updates from origin but doesn't update your local working copy with the changes. After you click Fetch origin, the button changes to "Pull Origin", to then bring the new master changes down to your current branch.
 
 <img src="https://github.com/WT-RMH/write-github-script/blob/master/images/Tellus-branches1.png">
 
@@ -15,6 +16,9 @@ Once your branch has been created, it's time to start making changes. Whenever y
 
 **Push Changes to repository**
 
+Once your changes are recorded in your local repository, the next step is to then **_Push_** these to the remote (online) repository; so that any user can access your changes on your branch if and when needed. 
+
+The benefits of both local and remote repositories is that you can tinker all you like without even being connected to the Internet, and then showcase your finished work on GitHub for collaborative version control. This two step process also makes it easy to have multiple collaborators working on the same project. 
 ***
 ### Creating a Pull request for QA
 
