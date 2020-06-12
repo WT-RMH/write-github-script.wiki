@@ -8,7 +8,7 @@ When working on a Tellus feature or fixing an issue, you should create a new bra
 > **NOTE:**
 > Once your branch is created it is important that you regularly "Fetch origin". This command downloads files, commits, and refs from a remote repository into your local repo. Fetching is what you do when you want to see what everybody else has been working on. A Fetch gets the latest updates from origin but doesn't update your local working copy with the changes. After you click Fetch origin, the button changes to "Pull Origin", to then bring the new master changes down to your current branch.
 
-<img src="https://github.com/WT-RMH/write-github-script/blob/master/images/Tellus-branches1.png">
+<img src="https://github.com/wood-thilsted/Tellus/blob/WT-RMH-wiki/.github/images/Tellus-branches1.png">
 
 **Commit changes locally**
 
@@ -25,11 +25,11 @@ The benefits of both local and remote repositories is that you can tinker all yo
 Pull Requests initiate a discussion about your commits. Because they're integrated with the underlying Git repository, the QA-er can see what changes to the code would be merged if they accept your request.  
 <br>
 At the point where a pull request is made, the relevant Issue can be linked using the Issue number.  
-[Click here for more information on Pull requests!](https://github.com/WT-RMH/write-github-script/wiki/Closing-issues-with-Pull-requests)
+[Click here for more information on Pull requests!](https://github.com/WT-RMH/write-github-script/wiki/Closing-issues-with-Pull-requests) ⭐ 
 
 Once a Pull Request has been opened, the member reviewing your changes may have questions or comments. Pull Requests are designed to encourage and capture this type of conversation and review.
 
-<img src="https://github.com/WT-RMH/write-github-script/blob/master/images/Tellus-branches2.png">
+<img src="https://github.com/wood-thilsted/Tellus/blob/WT-RMH-wiki/.github/images/Tellus-branches2.png">
 
 ***
 ### Merging the branch into Master 🥳 
@@ -39,5 +39,5 @@ Now that changes have been discussed and verified, it is now time to merge the c
 ProTip
 By incorporating certain keywords into the text of your Pull Request, you can associate issues with code. When your Pull Request is merged, the related issues are also closed. For example, entering the phrase Closes #32 would close issue number 32 in the repository. For more information, check out our help article.
 
-<img src="https://github.com/WT-RMH/write-github-script/blob/master/images/Tellus-branches3.png">
+<img src="https://github.com/wood-thilsted/Tellus/blob/WT-RMH-wiki/.github/images/Tellus-branches3.png">
 
