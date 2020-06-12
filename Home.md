@@ -9,13 +9,13 @@
 
 Hi there and welcome to the Tellus Github Wiki Page! Please click on the links below for more info.
 ***
-1. [Explaining Github ](https://github.com/WT-RMH/write-github-script/wiki/Explaining-Github)
+1. [Explaining Github ](https://github.com/wood-thilsted/Tellus/wiki/1.-Explaining-Github)
 
-2. [Tellus Development using Github, making branches etc.](https://github.com/WT-RMH/write-github-script/wiki/Tellus-Development-using-Github,-making-branches-etc.)
+2. [Tellus Development using Github, making branches etc.](https://github.com/wood-thilsted/Tellus/wiki/2.-Tellus-Development-using-Github)
 
-3. [Tellus Issues](https://github.com/WT-RMH/write-github-script/wiki/Tellus-Issues)
+3. [Tellus Issues](https://github.com/wood-thilsted/Tellus/wiki/3.-Tellus-Issues)
 
-4. [Github Projects using the KANBAN](https://github.com/WT-RMH/write-github-script/wiki/Github-Projects-using-the-KANBAN)
+4. [Github Projects using the KANBAN](https://github.com/wood-thilsted/Tellus/wiki/4.-Github-Projects-using-the-KANBAN)
 
-5. [Closing issues with Pull requests](https://github.com/WT-RMH/write-github-script/wiki/Closing-issues-with-Pull-requests) 
+5. [Closing issues with Pull requests](https://github.com/wood-thilsted/Tellus/wiki/5.-Closing-issues-with-Pull-requests) 
 ***
